@@ -11,15 +11,4 @@ Walk any game. Dump every script, remote, attribute, GUI, asset and string the c
 ### Loader
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/zVoidex/HEX/main/main.lua"))()
-
-
-UniversalDump/
-└── <GameName>_<PlaceId>_<timestamp>/
-    ├── scripts/       — Script, LocalScript, ModuleScript sources
-    ├── remotes/       — remotes.txt, remotes.lua, payloads.log
-    ├── instances/     — full tree, attributes.txt, values.txt
-    ├── gui/           — every GuiObject: class, path, visible, text
-    ├── assets/        — SoundId, Texture, Image, MeshId, AnimationId
-    ├── strings/       — string constants + URLs from readable scripts
-    └── meta/          — summary.txt, summary.lua
+loadstring(game:HttpGet("https://cdn.jsdelivr.net/gh/zVoidex/HEX@main/main.lua"))()
